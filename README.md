@@ -26,7 +26,7 @@ streamlit run app.py
 ```
 
 ## 🌐 Live demo
-[Add your Streamlit Community Cloud link here after deployment]
+[https://stock-market-dashboard-by-ahmad.streamlit.app/]
 
 ## 📁 Project structure
 ```
